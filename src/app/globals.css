@@ -1,0 +1,12 @@
+:root{--bg:#0b0d10;--panel:#13161b;--text:#e6edf3;--muted:#9aa4ad;--accent:#5b9cff;--danger:#ff5b6e;--success:#32d296}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif}
+.container{max-width:1100px;margin:0 auto;padding:24px}
+.appHeader{font-weight:700;margin-bottom:16px}
+.card{background:var(--panel);border:1px solid #1f232a;border-radius:10px;padding:16px}
+.input{width:100%;padding:10px;border-radius:8px;border:1px solid #2a2f37;background:#0e1116;color:var(--text)}
+.button{padding:10px 14px;border-radius:8px;border:1px solid #2a2f37;background:#18202b;color:var(--text);cursor:pointer}
+.button.primary{background:var(--accent);border-color:transparent;color:#06131e}
+.button.danger{background:var(--danger);border-color:transparent}
+.row{display:flex;gap:12px;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:12px}
